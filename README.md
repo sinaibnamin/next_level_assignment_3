@@ -172,7 +172,7 @@ erDiagram
 ---
 
 ## Viva Video
-TODO_ADD_VIVA_VIDEO_LINK
+[Viva video folder (Google Drive, four answers)](https://drive.google.com/drive/folders/1t8BC1NbShV2aS4gtdK7HEIdyhcm9jYAI?usp=sharing)
 
 ---
 
